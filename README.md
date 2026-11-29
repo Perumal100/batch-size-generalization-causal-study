@@ -153,3 +153,9 @@ jupyter notebook "Data Science Project.ipynb"
 ## 📄 License
 
 MIT License
+
+---
+
+## Portfolio
+
+Explore related AI engineering, data, and analytics work in [Perumal Marimuthu's portfolio](https://perumal100.github.io/Portfolio/).
